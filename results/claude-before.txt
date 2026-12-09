@@ -1,0 +1,80 @@
+........................................................................ [ 76%]
+........FFF...........                                                   [100%]
+=================================== FAILURES ===================================
+_________________ test_total_score_out_of_range_raises[args4] __________________
+
+args = (5, 40.01, 5, 5, 15)
+
+    @pytest.mark.parametrize(
+        "args",
+        [
+            (-1, 20, 5, 5, 15), (10.01, 20, 5, 5, 15), (11, 20, 5, 5, 15),   # ирц
+            (5, -1, 5, 5, 15), (5, 40.01, 5, 5, 15), (5, 41, 5, 5, 15),      # лаб
+            (5, 50, 5, 5, 15),                                              # лаб 50 (спецээр 40 хүртэл)
+            (5, 20, -1, 5, 15), (5, 20, 11, 5, 15),                         # сорил 1
+            (5, 20, 5, -1, 15), (5, 20, 5, 11, 15),                         # сорил 2
+            (5, 20, 5, 5, -1), (5, 20, 5, 5, 30.01), (5, 20, 5, 5, 31),     # шалгалт
+        ],
+    )
+    def test_total_score_out_of_range_raises(args):
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai1/test_claude.py:149: Failed
+_________________ test_total_score_out_of_range_raises[args5] __________________
+
+args = (5, 41, 5, 5, 15)
+
+    @pytest.mark.parametrize(
+        "args",
+        [
+            (-1, 20, 5, 5, 15), (10.01, 20, 5, 5, 15), (11, 20, 5, 5, 15),   # ирц
+            (5, -1, 5, 5, 15), (5, 40.01, 5, 5, 15), (5, 41, 5, 5, 15),      # лаб
+            (5, 50, 5, 5, 15),                                              # лаб 50 (спецээр 40 хүртэл)
+            (5, 20, -1, 5, 15), (5, 20, 11, 5, 15),                         # сорил 1
+            (5, 20, 5, -1, 15), (5, 20, 5, 11, 15),                         # сорил 2
+            (5, 20, 5, 5, -1), (5, 20, 5, 5, 30.01), (5, 20, 5, 5, 31),     # шалгалт
+        ],
+    )
+    def test_total_score_out_of_range_raises(args):
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai1/test_claude.py:149: Failed
+_________________ test_total_score_out_of_range_raises[args6] __________________
+
+args = (5, 50, 5, 5, 15)
+
+    @pytest.mark.parametrize(
+        "args",
+        [
+            (-1, 20, 5, 5, 15), (10.01, 20, 5, 5, 15), (11, 20, 5, 5, 15),   # ирц
+            (5, -1, 5, 5, 15), (5, 40.01, 5, 5, 15), (5, 41, 5, 5, 15),      # лаб
+            (5, 50, 5, 5, 15),                                              # лаб 50 (спецээр 40 хүртэл)
+            (5, 20, -1, 5, 15), (5, 20, 11, 5, 15),                         # сорил 1
+            (5, 20, 5, -1, 15), (5, 20, 5, 11, 15),                         # сорил 2
+            (5, 20, 5, 5, -1), (5, 20, 5, 5, 30.01), (5, 20, 5, 5, 31),     # шалгалт
+        ],
+    )
+    def test_total_score_out_of_range_raises(args):
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai1/test_claude.py:149: Failed
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.5-final-0 ________________
+
+Name      Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------
+calc.py      39      0     30      0   100%
+-----------------------------------------------------
+TOTAL        39      0     30      0   100%
+Coverage JSON written to file results/claude-before.json
+=========================== short test summary info ============================
+FAILED tests_ai1/test_claude.py::test_total_score_out_of_range_raises[args4]
+FAILED tests_ai1/test_claude.py::test_total_score_out_of_range_raises[args5]
+FAILED tests_ai1/test_claude.py::test_total_score_out_of_range_raises[args6]
+3 failed, 91 passed in 0.35s

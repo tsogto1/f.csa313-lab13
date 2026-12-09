@@ -1,0 +1,16 @@
+........................................................................ [ 87%]
+.xxx......                                                               [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.5-final-0 ________________
+
+Name      Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------
+calc.py      39      0     30      0   100%
+-----------------------------------------------------
+TOTAL        39      0     30      0   100%
+Coverage JSON written to file results/gemini-after.json
+=========================== short test summary info ============================
+XFAIL tests_ai2/test_gemini.py::test_total_score_out_of_range_raises_value_error[5-40.1-5-5-15] - Known lab upper-bound bug
+XFAIL tests_ai2/test_gemini.py::test_total_score_out_of_range_raises_value_error[5-45-5-5-15] - Known lab upper-bound bug
+XFAIL tests_ai2/test_gemini.py::test_total_score_out_of_range_raises_value_error[5-50-5-5-15] - Known lab upper-bound bug
+79 passed, 3 xfailed in 0.50s
